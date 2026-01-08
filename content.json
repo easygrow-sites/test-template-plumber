@@ -1,0 +1,340 @@
+{
+  "business": {
+    "name": "Test Template Plumber",
+    "tagline": "Sydney's Trusted Plumbing Experts - Fast, Reliable Service When You Need It Most",
+    "phone": "0400111222",
+    "email": "test@easygrow.contractors",
+    "address": "123 Main Street, Sydney",
+    "suburb": "Sydney",
+    "city": "Sydney",
+    "state": "QLD",
+    "postcode": "4000",
+    "country": "Australia",
+    "service": "Plumbing",
+    "serviceSlug": "plumbing",
+    "abn": "12 345 678 901",
+    "established": 2021,
+    "openingHours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 7:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "9:00 AM - 4:00 PM",
+      "sunday": "Closed"
+    },
+    "socialMedia": {
+      "facebook": "https://facebook.com/testtemplateplumber",
+      "instagram": "https://instagram.com/testtemplateplumber",
+      "google": "https://g.page/testtemplateplumber"
+    }
+  },
+  "services": [
+    {
+      "title": "Emergency Plumbing Repairs",
+      "slug": "emergency-plumbing-repairs",
+      "shortDescription": "Available 24/7 for urgent plumbing emergencies including burst pipes, gas leaks, and major blockages...",
+      "description": "Available 24/7 for urgent plumbing emergencies including burst pipes, gas leaks, and major blockages. Our licensed plumbers respond quickly to prevent water damage and restore your home's safety. Fast response times with upfront pricing and no hidden fees.",
+      "price": "From $150",
+      "duration": "Varies",
+      "icon": "star",
+      "features": [],
+      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop"
+    },
+    {
+      "title": "Blocked Drain Services",
+      "slug": "blocked-drain-services",
+      "shortDescription": "Professional drain cleaning and unblocking services for kitchens, bathrooms, and stormwater drains. ...",
+      "description": "Professional drain cleaning and unblocking services for kitchens, bathrooms, and stormwater drains. Using advanced equipment including CCTV inspection and high-pressure water jetting to clear stubborn blockages. All work comes with a satisfaction guarantee.",
+      "price": "From $180",
+      "duration": "Varies",
+      "icon": "star",
+      "features": [],
+      "image": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?w=800&h=600&fit=crop"
+    },
+    {
+      "title": "Hot Water System Installation & Repair",
+      "slug": "hot-water-system-installation-repair",
+      "shortDescription": "Complete hot water solutions including gas, electric, and solar hot water system installation, repai...",
+      "description": "Complete hot water solutions including gas, electric, and solar hot water system installation, repair, and replacement. Our experienced technicians work with all major brands and provide expert advice on the most energy-efficient options for your home.",
+      "price": "From $1,200",
+      "duration": "Varies",
+      "icon": "star",
+      "features": [],
+      "image": "https://images.unsplash.com/photo-1558618047-3c8c76c7d1b3?w=800&h=600&fit=crop"
+    },
+    {
+      "title": "Tap & Toilet Repairs",
+      "slug": "tap-toilet-repairs",
+      "shortDescription": "Fix leaking taps, running toilets, and faulty fixtures with precision and care. We handle everything...",
+      "description": "Fix leaking taps, running toilets, and faulty fixtures with precision and care. We handle everything from simple washer replacements to complete tap and toilet installations. Quality parts and workmanship backed by our warranty.",
+      "price": "From $120",
+      "duration": "Varies",
+      "icon": "star",
+      "features": [],
+      "image": "https://images.unsplash.com/photo-1513880989635-6eb491ce7f5b?w=800&h=600&fit=crop"
+    },
+    {
+      "title": "Gas Fitting Services",
+      "slug": "gas-fitting-services",
+      "shortDescription": "Licensed gas fitting services for appliance connections, gas line installations, and safety inspecti...",
+      "description": "Licensed gas fitting services for appliance connections, gas line installations, and safety inspections. All work complies with Australian safety standards and regulations. We service cooktops, hot water systems, heating units, and outdoor BBQ connections.",
+      "price": "From $200",
+      "duration": "Varies",
+      "icon": "star",
+      "features": [],
+      "image": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=800&h=600&fit=crop"
+    },
+    {
+      "title": "Bathroom & Kitchen Plumbing",
+      "slug": "bathroom-kitchen-plumbing",
+      "shortDescription": "Complete plumbing services for bathroom and kitchen renovations including new installations, relocat...",
+      "description": "Complete plumbing services for bathroom and kitchen renovations including new installations, relocations, and upgrades. From basin and sink installations to complete bathroom fitouts, we ensure quality workmanship that stands the test of time.",
+      "price": "From $350",
+      "duration": "Varies",
+      "icon": "star",
+      "features": [],
+      "image": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=800&h=600&fit=crop"
+    }
+  ],
+  "serviceAreas": [
+    {
+      "name": "Sydney",
+      "slug": "sydney",
+      "description": "Located in the heart of Sydney, we're your local Test Template Plumber destination."
+    },
+    {
+      "name": "Sydney CBD",
+      "slug": "sydney-cbd",
+      "description": "Serving the Sydney CBD with exceptional service and quality."
+    },
+    {
+      "name": "Surrounding Areas",
+      "slug": "surrounding-areas",
+      "description": "We proudly serve Sydney and all surrounding suburbs."
+    }
+  ],
+  "team": [
+    {
+      "name": "Owner",
+      "role": "Founder & Lead Specialist",
+      "bio": "With over 15 years of experience, our founder established Test Template Plumber to bring world-class plumbing services to Sydney.",
+      "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&h=400&fit=crop",
+      "specialties": [
+        "Management",
+        "Customer Service",
+        "Quality Assurance"
+      ]
+    },
+    {
+      "name": "Senior Specialist",
+      "role": "Senior Team Member",
+      "bio": "Our senior specialist brings 10 years of experience and is known for delivering exceptional results.",
+      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop",
+      "specialties": [
+        "Expertise",
+        "Precision",
+        "Customer Care"
+      ]
+    },
+    {
+      "name": "Team Member",
+      "role": "Specialist",
+      "bio": "Passionate about plumbing, bringing fresh ideas and excellent service to every client.",
+      "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop",
+      "specialties": [
+        "Innovation",
+        "Quality",
+        "Reliability"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Sarah M.",
+      "location": "Sydney",
+      "text": "I've been coming to Test Template Plumber for years and wouldn't trust anyone else. The team are true professionals!",
+      "rating": 5,
+      "service": "Emergency Plumbing Repairs",
+      "date": "2024-11"
+    },
+    {
+      "name": "David N.",
+      "location": "Sydney",
+      "text": "Finally found a plumbing that delivers quality every time. Quick, professional, and great value.",
+      "rating": 5,
+      "service": "Blocked Drain Services",
+      "date": "2024-10"
+    },
+    {
+      "name": "Jessica W.",
+      "location": "Sydney",
+      "text": "Test Template Plumber exceeded all my expectations. The team was professional and the results were amazing!",
+      "rating": 5,
+      "service": "Hot Water System Installation & Repair",
+      "date": "2024-09"
+    },
+    {
+      "name": "Amanda C.",
+      "location": "Sydney",
+      "text": "Best service in the area. Fair prices and great communication throughout.",
+      "rating": 5,
+      "service": "Emergency Plumbing Repairs",
+      "date": "2024-11"
+    },
+    {
+      "name": "Sophie B.",
+      "location": "Sydney",
+      "text": "Called for an emergency and they were there within the hour. Couldn't be happier!",
+      "rating": 5,
+      "service": "Blocked Drain Services",
+      "date": "2024-08"
+    },
+    {
+      "name": "Rachel G.",
+      "location": "Sydney",
+      "text": "Professional, reliable, and great attention to detail. Highly recommended!",
+      "rating": 5,
+      "service": "Hot Water System Installation & Repair",
+      "date": "2024-10"
+    }
+  ],
+  "faq": [
+    {
+      "question": "How do I book an appointment?",
+      "answer": "You can book online through our website 24/7, call us on 0400111222 during business hours, or send us a message on social media."
+    },
+    {
+      "question": "What is your cancellation policy?",
+      "answer": "We require 24 hours notice for cancellations or rescheduling. Late cancellations may incur a fee. We understand emergencies happen and will always work with you."
+    },
+    {
+      "question": "Do you offer free consultations?",
+      "answer": "Yes! We offer complimentary consultations for all our services. This helps us understand your needs and provide an accurate quote."
+    },
+    {
+      "question": "What areas do you service?",
+      "answer": "We primarily service Sydney, Sydney, and surrounding areas within QLD. Contact us to confirm we cover your location."
+    },
+    {
+      "question": "Is parking available?",
+      "answer": "Yes! Free parking is available near our location. There's also street parking and public transport options nearby."
+    },
+    {
+      "question": "What payment methods do you accept?",
+      "answer": "We accept all major credit cards, EFTPOS, bank transfer, and cash. Payment plans may be available for larger services."
+    },
+    {
+      "question": "Are you licensed and insured?",
+      "answer": "Yes, we are fully licensed and insured. All our team members hold current certifications and undergo regular training."
+    },
+    {
+      "question": "Do you offer warranties on your work?",
+      "answer": "Yes! We stand behind our work with satisfaction guarantees and warranties on applicable services. Ask us for details."
+    }
+  ],
+  "about": {
+    "title": "Sydney's Most Trusted Plumbing Since 2021",
+    "story": "Test Template Plumber has been serving Sydney and surrounding areas with professional plumbing services for over a decade. Our team of fully licensed and insured plumbers brings expertise, reliability, and honest pricing to every job. We specialise in both residential and commercial plumbing, from emergency repairs to complete system installations. At Test Template Plumber, we understand that plumbing issues can be stressful and disruptive, which is why we're committed to providing fast, efficient service with transparent pricing and quality workmanship. Our local knowledge of Sydney's plumbing systems and regulations ensures every job meets the highest standards of safety and compliance.",
+    "mission": "Our mission is to deliver exceptional plumbing services in a welcoming environment, using sustainable practices and premium products.",
+    "values": [
+      {
+        "title": "Excellence",
+        "description": "We never stop learning. Our team regularly trains with industry leaders to stay at the forefront of techniques and trends."
+      },
+      {
+        "title": "Honesty",
+        "description": "We'll always give you honest advice about what's achievable and what's best for your needs."
+      },
+      {
+        "title": "Reliability",
+        "description": "We're committed to showing up on time, every time, and delivering on our promises."
+      }
+    ],
+    "features": [
+      "Licensed & Fully Insured",
+      "Locally Owned Since 2021",
+      "Quality Guaranteed",
+      "Premium Products & Materials",
+      "Complimentary Consultations",
+      "Easy Parking Available"
+    ]
+  },
+  "gallery": [
+    {
+      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=600&fit=crop",
+      "alt": "Our work - Example 1",
+      "category": "Featured"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?w=600&h=600&fit=crop",
+      "alt": "Our work - Example 2",
+      "category": "Recent"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1558618047-3c8c76c7d1b3?w=600&h=600&fit=crop",
+      "alt": "Our work - Example 3",
+      "category": "Featured"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1513880989635-6eb491ce7f5b?w=600&h=600&fit=crop",
+      "alt": "Our work - Example 4",
+      "category": "Recent"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=600&h=600&fit=crop",
+      "alt": "Our work - Example 5",
+      "category": "Featured"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=600&h=600&fit=crop",
+      "alt": "Our work - Example 6",
+      "category": "Recent"
+    }
+  ],
+  "seo": {
+    "siteName": "Test Template Plumber Sydney",
+    "siteUrl": "https://testtemplateplumber.com.au",
+    "title": "Test Template Plumber | Best Plumbing Sydney | Sydney Plumbing",
+    "description": "Sydney's top-rated plumbing in Sydney. Expert service, premium quality. Award-winning team, competitive prices. Book online today!",
+    "keywords": [
+      "plumbing sydney",
+      "plumbing sydney",
+      "best plumbing sydney",
+      "sydney plumbing",
+      "sydney plumbing",
+      "local plumbing",
+      "plumbing near me",
+      "professional plumbing",
+      "plumbing services",
+      "QLD plumbing"
+    ]
+  },
+  "schema": {
+    "type": "LocalBusiness",
+    "priceRange": "$$"
+  },
+  "colors": {
+    "primary": "#2563eb",
+    "primaryLight": "#3b82f6",
+    "secondary": "#1e3a5f",
+    "accent": "#10b981"
+  },
+  "images": {
+    "hero": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1920&h=1080&fit=crop",
+    "about": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=800&h=600&fit=crop"
+  },
+  "copy": {
+    "heroSubtitle": "Professional plumbing services with quality results guaranteed.",
+    "servicesSubtitle": "From routine maintenance to specialized services, our expert team delivers exceptional results.",
+    "teamTitle": "Meet Our Team",
+    "teamSubtitle": "Experienced professionals dedicated to delivering quality plumbing services.",
+    "ctaTitle": "Ready for Professional Plumbing?",
+    "ctaSubtitle": "Get a free quote today and experience the Test Template Plumber difference."
+  },
+  "cta": {
+    "primary": "Book Online",
+    "secondary": "Call Now",
+    "consultation": "Free Consultation"
+  }
+}
